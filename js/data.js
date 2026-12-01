@@ -31,7 +31,7 @@ const TEAM = [
   { id: "minseok", name: "민석", role: "웹 개발 총괄", intro: "세련된 연출을 좋아하고, 인간적인 서사에 매력을 느낍니다." },
   { id: "soonpyo", name: "순표", role: "디자인", intro: "끝나지 않은 작품은 못 보고, 해석이 다양한 걸 좋아합니다." },
   { id: "jinwoo", name: "진우", role: "기획", intro: "영화가 끝난 뒤에도 영화에서 헤어나오지 못하는 여운이 긴 영화를 선호해요. 또한 판타지 장르를 좋아합니다" },
-  { id: "youngrok", name: "영록", role: "구조 설계", intro: "반전 있는 스릴러를 찾아다녀요." },
+  { id: "youngrok", name: "영록", role: "구조 설계", intro: "한 사람의 인생과 가치관을 볼 수 있는 전기 영화를 좋아해요. 또한 전쟁 영화도 좋아합니다." },
   { id: "jiwon", name: "지원", role: "디자인", intro: "정주행 각 나오는 드라마 담당." }
 ];
 
@@ -142,7 +142,7 @@ const PICKS = [
   {
     title: "드골", type: "movie", member: "youngrok",
     year: 2026, genre: "드라마 · 전기 · 역사", rating: 4.7,
-    poster: "", theme: "city",
+    poster: "images/posters/드골 포스터.jpg", theme: "city",
     oneLine: "2부작 대서사시로 부활한 자유 프랑스의 설계자, 샤를 드골의 일대기.",
     review: "2026년 2부작으로 개봉해 방대한 스케일로 담아낸 전기 영화입니다. 1부에서 제2차 세계대전 당시 런던 망명과 레지스탕스 결성의 긴박한 순간을 다뤘다면, 2부에서는 종전 이후 전후 복구와 알제리 전쟁, 제5공화국 수립에 이르기까지 현대 프랑스를 설계한 정치적 결단과 인간적 고뇌를 입체적으로 조명합니다.",
     likes: [
@@ -157,7 +157,7 @@ const PICKS = [
   {
     title: "오펜하이머", type: "drama", member: "youngrok",
     year: 2023, genre: "드라마 · 스릴러 · 전기", rating: 4.9,
-    poster: "", theme: "ocean",
+    poster: "images/posters/오펜하이머 포스터.jpg", theme: "ocean",
     oneLine: "세상을 구하기 위해 세상을 파괴할 위험을 감수해야 했던 천재의 고뇌.",
     review: "맨해튼 프로젝트의 긴박함과 이후 청문회에서 벌어지는 심리적 압박을 흑백과 컬러의 교차 편집으로 완벽하게 엮어낸 걸작입니다. 3시간이라는 긴 러닝타임 내내 대사와 사운드만으로도 숨 막히는 서스펜스를 만들어내는 연출이 압도적입니다.",
     likes: [
