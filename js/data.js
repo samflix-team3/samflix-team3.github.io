@@ -155,7 +155,7 @@ const PICKS = [
     ]
   },
   {
-    title: "오펜하이머", type: "drama", member: "youngrok",
+    title: "오펜하이머", type: "movie", member: "youngrok",
     year: 2023, genre: "드라마 · 스릴러 · 전기", rating: 4.9,
     poster: "images/posters/오펜하이머 포스터.jpg", theme: "ocean",
     oneLine: "세상을 구하기 위해 세상을 파괴할 위험을 감수해야 했던 천재의 고뇌.",
