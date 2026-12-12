@@ -166,7 +166,7 @@ const PICKS = [
     ],
     comments: [
       { member: "jiwon", text: "이거 진짜 저도 재밌게 봤어요. 저희가 응물의 후배인 이유" },
-      { member: "minseok", text: "추천 감사합니다!" }
+      { member: "minseok", text: "놀란의 다큐멘터리 같은 영화.. 한 사람의 인생을 알 수 있어서 좋았습니다." }
     ]
   },
   {
