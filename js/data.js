@@ -57,7 +57,7 @@ const PICKS = [
     likes: ["니콜라스 브리텔의 우아하고도 비극적인 음악", "배우들의 압도적인 연기와 치밀한 심리 묘사", "올드머니 감성이 돋보이는 의상과 미장센"],
     comments: [
       { member: "jinwoo", text: "가족회의가 너무 살벌함;;" },
-      { member: "youngrok", text: "추천 감사합니다!" },
+      { member: "youngrok", text: "매 회가 결승전급 긴장감인데 마지막 화 엔딩은 진짜 역대급 소름이었어요!" },
       { member: "soonpyo", text: "가진 자들이 하는 경쟁이 제일 구경할 거리가 많고 재밌죠.. 올드머니 감성 저도 좋아하는데 한 번 봐야겠습니다" }
     ]
   },
@@ -70,7 +70,7 @@ const PICKS = [
     likes: ["나홍진 감독 특유의 긴장감과 연출력", "극한의 공포 상황에 배치된 유머", "성애: (마베이요를 본 후) 오빠 사랑해~!"],
     comments: [
        { member: "jiwon", text: "음음 호프 한번 더 봐야겠네요" },
-       { member: "youngrok", text: "추천 감사합니다!" },
+       { member: "youngrok", text: "미스터리한 분위기가 끝까지 긴장감을 놓지 못하게 하네요!" },
     ]
   },
 {
@@ -108,7 +108,7 @@ const PICKS = [
 
   comments: [
     { member: "minseok", text: "정말 연말 분위기에 어울리는 영화..! 마음이 따뜻해지고 마지막에 함께 저녁식사하는 모습은 나까지 기분이 좋아지게함." },
-    { member: "youngrok", text: "추천 감사합니다!" },
+    { member: "youngrok", text: "실화 바탕이라 더 뭉클하고, 두 사람이 친구가 되어가는 과정이 참 좋았어요." },
     { member: "soonpyo", text: "5.0이라니.. 강추 작품이네요. 서로를 어떻게 이해하게 되었는지 저도 한 번 들어보겠습니다!" }
   ]
 },
@@ -135,7 +135,7 @@ const PICKS = [
 
   comments: [
     { member: "minseok", text: "방사능의 위험성을 다시 한 번 깨닫게 해주는 영화.. 픽션이 아닌 논픽션인게 더 무서운듯한 영화같다." },
-    { member: "youngrok", text: "추천 감사합니다!" },
+    { member: "youngrok", text: "공포 영화보다 더 무섭고 먹먹하게 다가오는 역대급 웰메이드 드라마입니다." },
     { member: "soonpyo", text: "거짓의 대가는 늘 분명하고 참혹하죠.. 실제 사건을 바탕으로 했다니 정말 두근거리고 내용이 기대 되는 작품이네요" }
   ]
 },
