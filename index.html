@@ -9,6 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Nanum+Pen+Script&family=Noto+Sans+KR:wght@400;500;700&family=Playfair+Display:ital,wght@1,800&display=swap" rel="stylesheet" />
+  <!-- 오픈소스 라이브러리: AOS (Animate On Scroll, MIT License) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
@@ -182,5 +184,15 @@
 
   <script src="js/data.js"></script>
   <script src="js/main.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    // AOS: 스크롤할 때 섹션이 아래에서 부드럽게 나타나는 효과
+    // (라이브러리를 못 불러와도 화면이 안 깨지도록 AOS가 있을 때만 적용)
+    if (window.AOS) {
+      document.querySelectorAll(".section__head, #grid, #teamList, .about")
+        .forEach(el => el.setAttribute("data-aos", "fade-up"));
+      AOS.init({ duration: 800, once: true, offset: 80 });
+    }
+  </script>
 </body>
 </html>
