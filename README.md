@@ -97,8 +97,8 @@ samflix-team3.github.io/
 
 | 이름 | GitHub | 역할 | 주요 기여 | 커밋 |
 |---|---|---|---|---|
-| 민석 | [happymskim-coder](https://github.com/happymskim-coder) | 웹 개발 총괄 | 웹사이트 기본 틀 제작, 디자인 및 핵심 기능 구현, 데이터 구조 설계, 배포 환경 구축, PR 검토 및 오류 복구, 추천작 2편 | 33 |
-| 진우 | [jinooo12](https://github.com/jinooo12) | 기획 | 주제 선정, 웹페이지 초안 제작, 추천작 2편 및 코멘트 작성, 오픈소스 프로젝트 개선, readme 문서화 개선 | 10 |
+| 민석 | [happymskim-coder](https://github.com/happymskim-coder) | 웹 개발 총괄 | 웹사이트 기본 틀 제작, 디자인 및 핵심 기능 구현, 데이터 구조 설계, 배포 환경 구축, PR 검토 및 오류 복구, 추천작 2편 | 40 |
+| 진우 | [jinooo12](https://github.com/jinooo12) | 기획 | 주제 선정, 웹페이지 초안 제작, 추천작 2편 및 코멘트 작성, 오픈소스 프로젝트 개선, readme 문서화 개선 | 16 |
 | 순표 | [soonpyo6](https://github.com/soonpyo6) | 디자인 | 추천작 2편 소개 및 포스터 등록, 포스터 파일 정리, 코멘트 작성, PR #3 | 6 |
 | 영록 | [rockt0419](https://github.com/rockt0419) | 구조 설계 | 추천작 2편 소개 및 포스터 등록, PR #4 · #5 | 5 |
 | 지원 | [angjiwonk](https://github.com/angjiwonk) | 디자인 | 추천작 2편 소개 및 포스터 등록, 코멘트 작성, PR #1 · #2 | 4 |
@@ -111,10 +111,10 @@ samflix-team3.github.io/
 
 | 항목 | 내용 |
 |---|---|
-| 커밋 | 총 OO개 (2026.11.24 ~ 2026.12.OO) |
-| Pull Request | 총 OO개 — 팀원 PR을 리뷰 후 머지, 중복 PR은 닫음 |
+| 커밋 | 총 77개 (2026.11.24 ~ 2026.12.13) - 작업 커밋 71개 + PR 머지 6개 |
+| Pull Request | 총 8개 - 6개 머지, 2개 종료(중복 PR, 후속 PR로 대체) |
 | 브랜치 | `main` + 작업별 브랜치 3개 (`chore/repo-setup`, `feat/aos-animation`, `jinooo12-patch-1`) — 각각 PR로 `main`에 머지 |
-| Issue | 총 OO개 — 할 일 관리, 버그 보고, 개선 요청 |
+| Issue | 총 4개 — 저장소 설정, 오픈소스 적용, README 문서화, 예시 코멘트 개선 (모두 해결) |
 | 배포 | GitHub Pages 자동 배포 (Actions: pages build and deployment) |
 
 ### 협업 방식
