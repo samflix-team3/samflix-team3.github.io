@@ -105,8 +105,6 @@ samflix-team3.github.io/
 
 > 지원은 `angjiwonk`, `angjiwonkkk` 두 계정으로 커밋하였으며, 위 커밋 수는 두 계정을 합산한 값입니다.
 
-> 지원 님은 `angjiwonk`, `angjiwonkkk` 두 계정으로 커밋했으며, 위 커밋 수는 두 계정을 합친 값입니다.
-
 ## 7. GitHub 활동 요약
 
 <!-- ✏️ 브랜치·이슈 작업을 마친 뒤 숫자를 채워 주세요 -->
@@ -115,8 +113,7 @@ samflix-team3.github.io/
 |---|---|
 | 커밋 | 총 OO개 (2026.11.24 ~ 2026.12.OO) |
 | Pull Request | 총 OO개 — 팀원 PR을 리뷰 후 머지, 중복 PR은 닫음 |
-| 브랜치 | `main` + 작업별 브랜치 OO개 (예: `docs/readme`, `chore/license-gitignore`, `feat/aos-animation`) |
-| Issue | 총 OO개 — 할 일 관리, 버그 보고, 개선 요청 |
+| 브랜치 | `main` + 작업별 브랜치 3개 (`chore/repo-setup`, `feat/aos-animation`, `jinooo12-patch-1`) — 각각 PR로 `main`에 머지 || Issue | 총 OO개 — 할 일 관리, 버그 보고, 개선 요청 |
 | 배포 | GitHub Pages 자동 배포 (Actions: pages build and deployment) |
 
 ### 협업 방식
