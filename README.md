@@ -113,7 +113,8 @@ samflix-team3.github.io/
 |---|---|
 | 커밋 | 총 OO개 (2026.11.24 ~ 2026.12.OO) |
 | Pull Request | 총 OO개 — 팀원 PR을 리뷰 후 머지, 중복 PR은 닫음 |
-| 브랜치 | `main` + 작업별 브랜치 3개 (`chore/repo-setup`, `feat/aos-animation`, `jinooo12-patch-1`) — 각각 PR로 `main`에 머지 || Issue | 총 OO개 — 할 일 관리, 버그 보고, 개선 요청 |
+| 브랜치 | `main` + 작업별 브랜치 3개 (`chore/repo-setup`, `feat/aos-animation`, `jinooo12-patch-1`) — 각각 PR로 `main`에 머지 |
+| Issue | 총 OO개 — 할 일 관리, 버그 보고, 개선 요청 |
 | 배포 | GitHub Pages 자동 배포 (Actions: pages build and deployment) |
 
 ### 협업 방식
